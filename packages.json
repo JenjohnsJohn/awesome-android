@@ -1,0 +1,50 @@
+[
+  {
+    "name": "androidx.room:room-runtime",
+    "category": "android",
+    "registry": "maven",
+    "source": "https://developer.android.com/jetpack/androidx/releases/room",
+    "usage": "Persist structured records",
+    "install": "implementation(\"androidx.room:room-runtime:<version>\")"
+  },
+  {
+    "name": "androidx.work:work-runtime-ktx",
+    "category": "android",
+    "registry": "maven",
+    "source": "https://developer.android.com/jetpack/androidx/releases/work",
+    "usage": "Schedule deferred synchronization",
+    "install": "implementation(\"androidx.work:work-runtime-ktx:<version>\")"
+  },
+  {
+    "name": "com.squareup.retrofit2:retrofit",
+    "category": "android",
+    "registry": "maven",
+    "source": "https://central.sonatype.com/artifact/com.squareup.retrofit2/retrofit",
+    "usage": "Map HTTP endpoints to interfaces",
+    "install": "implementation(\"com.squareup.retrofit2:retrofit:<version>\")"
+  },
+  {
+    "name": "com.squareup.okhttp3:okhttp",
+    "category": "android",
+    "registry": "maven",
+    "source": "https://central.sonatype.com/artifact/com.squareup.okhttp3/okhttp",
+    "usage": "Control transport timeouts",
+    "install": "implementation(\"com.squareup.okhttp3:okhttp:<version>\")"
+  },
+  {
+    "name": "org.jetbrains.kotlinx:kotlinx-coroutines-android",
+    "category": "android",
+    "registry": "maven",
+    "source": "https://central.sonatype.com/artifact/org.jetbrains.kotlinx/kotlinx-coroutines-android",
+    "usage": "Scope asynchronous work",
+    "install": "implementation(\"org.jetbrains.kotlinx:kotlinx-coroutines-android:<version>\")"
+  },
+  {
+    "name": "androidx.datastore:datastore-preferences",
+    "category": "android",
+    "registry": "maven",
+    "source": "https://developer.android.com/jetpack/androidx/releases/datastore",
+    "usage": "Store small preferences",
+    "install": "implementation(\"androidx.datastore:datastore-preferences:<version>\")"
+  }
+]
